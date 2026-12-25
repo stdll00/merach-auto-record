@@ -69,8 +69,14 @@ that depends on this package, plus the HealthKit capability and
 
 ## CI
 
-GitHub Actions runs `swift build` and `swift test` on `macos-14` for
-every push and pull request to `master`.
+GitHub Actions is intended to run `swift build` and `swift test` on
+`macos-14` for every push and pull request to `master`. The workflow
+file (`.github/workflows/ci.yml`, in this checkout) is **not in the
+repo yet**: the GitHub App used to push this code cannot create
+workflow files (GitHub returns 403 for `.github/workflows/*`), so
+please add that one file yourself via the GitHub web UI ("Add file" in
+the repo) — after that, CI will run on the next push. The workflow
+itself is ready and its YAML was validated locally.
 
 Note on branches: this repo uses **`master`** as its working branch.
 GitHub still lists `main` as the default branch in the repo settings,
